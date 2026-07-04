@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bn_gen"
+version = "0.1.0"
+authors = [{name="Kamogelo Sithole", email="sitholekamogelo07@gmail.com"}]
+description = "Bayesian Network Generator — learn, inspect and synthesise tabular data"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "pandas>=2.0",
+  "numpy>=1.24",
+  "matplotlib>=3.8",
+  "networkx>=3.2",
+  "PyYAML>=6.0",
+  "python-multipart",
+  "scipy>=1.10",
+  "fastapi>=0.110",
+  "uvicorn[standard]>=0.29"
+]
+
+[project.scripts]
+bn = "bn.cli:main"
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["bn*"]

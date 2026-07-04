@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+*.egg
+
+# Models / data (generated at runtime)
+models/*/model.json
+models/*/dag.png
+models/*/data.csv
+models/*/meta.json
+models/*/history.json
+models/*/samples/
+samples/
+figures/
+data/processed/
+
+# Next.js
+ui/.next/
+ui/node_modules/
+ui/.env*.local
+
+# Misc
+.DS_Store
+*.log
